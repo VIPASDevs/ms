@@ -50,6 +50,7 @@ PS3='[select] '
 # ALIASES
 alias rip-mp4='yt-dlp -f "bestvideo[ext=mp4]+bestaudio[ext=m4a]/mp4"'
 alias rip-mp3='yt-dlp -x --audio-format mp3'
+alias rip-wav='yt-dlp -x --audio-format wav'
 alias bluetooth='blueman-manager'
 alias compile='nasm -f elf64'
 
